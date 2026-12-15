@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><title>Lecture Relay</title>
+<style>
+*{box-sizing:border-box}body{width:360px;margin:0;padding:22px;background:#f4f6ff;color:#182352;font:14px/1.45 Arial}
+header{display:flex;align-items:center;gap:10px;font-size:21px;letter-spacing:-.7px;font-weight:bold}
+img{width:34px}label{display:block;font-weight:bold;margin:17px 0 6px}
+input,button{width:100%;border:1px solid #c8cee3;padding:11px;border-radius:10px;font:inherit}
+button{color:white;background:#4438b8;border:none;cursor:pointer;font-weight:bold}
+button:disabled{opacity:.6}p{font-size:13px;color:#434f75}output{display:block;margin-top:10px}
+</style>
+<header><img src="icon.png" alt=""> Lecture Relay</header>
+<form>
+<label for="source">Видео или плейлист YouTube</label>
+<input id="source" required type="url" placeholder="https://www.youtube.com/watch?v=…">
+<label for="book">Блокнот NotebookLM</label>
+<input id="book" type="url" placeholder="Ссылка на блокнот или оставьте пустым">
+<p>Пустое поле создаст новый блокнот в основном аккаунте Google.</p>
+<p id="notice">В NotebookLM отправится ссылка, при отказе возможна передача аудио или текста. Используйте материалы, которые разрешено передавать. Проверьте доступ к блокноту.</p>
+<button>Добавить в NotebookLM</button>
+<output aria-live="polite"></output>
+</form><script src="popup.js"></script></html>
